@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+work/
+logs/
+crash-reports/
+*.log
+.idea/
+*.iml
+.env
+.env.*
+external-deps/
